@@ -33,6 +33,7 @@ I'm an AI enthusiast and developer from Indonesia with a Bachelor's degree in In
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Ruang](https://github.com/rizkilahi/ruang) (fork) | 3D virtual office and mission control for local AI agents (Hermes Agent, OpenCode). In my fork: a Hermes Dashboard REST API adapter with fallback, and a configurable command timeout for slow hosts | TypeScript, Node.js |
 | [EduScroll](https://github.com/rizkilahi/eduscroll-app) | Short-form scrolling platform for educational content: video, PDF and infographic posts, follows, verified creators | FastAPI, PostgreSQL, Next.js, TypeScript |
 | [YouTube Downloader Pro](https://github.com/rizkilahi/Youtube-downloader---rizz) | Video and audio downloader for 1000+ sites with a web dashboard, live progress and a scriptable CLI | Python, FastAPI, yt-dlp, FFmpeg |
 | [UKM Space](https://github.com/rizkilahi/ukmspace) | Management system for student organizations: events, members, registrations, analytics | Laravel 11, MySQL, Bootstrap |
