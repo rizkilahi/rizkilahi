@@ -1,8 +1,8 @@
-<img src="img/banner.jpg" alt="Muhamad Rizki Ilahi, Software Developer" width="100%" />
+<img src="img/banner.jpg" alt="Muhamad Rizki Ilahi, AI Enthusiast & Developer" width="100%" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=480&lines=Full-stack+web+%26+mobile+developer;Machine+learning+%26+network+security;Teaching+kids+to+code" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=480&lines=AI+enthusiast+%26+developer;Machine+learning+%26+LLM-powered+apps;Full-stack+web+%26+mobile;Teaching+kids+to+code" alt="Typing SVG" />
 
 <a href="https://www.linkedin.com/in/muhamad-rizki-ilahi-337a55208/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:muhamadrizkiilahi03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -15,10 +15,11 @@
 
 ## About me
 
-I'm a software developer from Indonesia with a Bachelor's degree in Information Technology from Telkom University, specializing in network security. I build web and mobile apps end to end, from the API and database to the interface, and I like turning messy manual workflows into tools people actually use.
+I'm an AI enthusiast and developer from Indonesia with a Bachelor's degree in Information Technology from Telkom University, specializing in network security. What excites me most is AI: machine learning models and LLM-powered apps that turn messy manual work into tools people actually use. I build them end to end, from the model and API to the interface.
 
-- 🛠️ Building with **Python/FastAPI**, **TypeScript/React/Next.js**, **Laravel** and **Flutter**
-- 🔬 Interested in **machine learning** and **network security**, especially lightweight models for IoT
+- 🤖 Exploring **machine learning** and **LLM-powered apps**
+- 🔬 Researching **lightweight ML for network security**, such as quantized intrusion detection models for IoT
+- 🛠️ Building full-stack with **Python/FastAPI**, **TypeScript/React/Next.js**, **Laravel** and **Flutter**
 - 👨‍🏫 Teaching coding to kids, see [materi-HTML](https://github.com/rizkilahi/materi-HTML)
 
 ## Tech stack
