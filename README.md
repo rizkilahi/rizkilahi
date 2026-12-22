@@ -42,8 +42,9 @@ I'm an AI enthusiast and developer from Indonesia with a Bachelor's degree in In
 
 ## Research
 
-**R-CICIDS2017: Making the IDS Benchmark Realistic for Quantized Models in IoT Deployments**
-<br/>Muhamad Rizki Ilahi et al. · IEEE conference proceedings, 2025
+**[R-CICIDS2017: Making the IDS Benchmark Realistic for Quantized Models in IoT Deployments](https://ieeexplore.ieee.org/document/11382697/)**
+<br/>**Muhamad Rizki Ilahi**, Aji Gautama Putrada, Hassan Rizky Putra Sailellah
+<br/>2025 International Symposium on Intelligent Signal Processing and Communication Systems (ISPACS), IEEE · DOI: [10.1109/ISPACS68724.2025.11382697](https://doi.org/10.1109/ISPACS68724.2025.11382697)
 
 A more realistic version of the CICIDS2017 intrusion detection dataset, plus a dynamically quantized DNN of only 14.9 KB that keeps high accuracy on resource-constrained IoT edge devices.
 
