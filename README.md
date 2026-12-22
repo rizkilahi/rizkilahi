@@ -25,8 +25,8 @@ I'm an AI enthusiast and developer from Indonesia with a Bachelor's degree in In
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,react,nextjs,tailwind,php,laravel,java&perline=10" alt="Languages and frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,postgres,mysql,mongodb,firebase,docker,aws,git,linux&perline=10" alt="Mobile, databases and tools" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,ts,js,react,nextjs,tailwind,php,laravel&perline=11" alt="AI, languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=java,flutter,dart,postgres,mysql,mongodb,firebase,docker,aws,git,linux&perline=11" alt="Mobile, databases and tools" />
 </p>
 
 ## Featured projects
